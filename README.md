@@ -19,9 +19,17 @@ Both are Windows apps. They install per user, no admin rights needed, and uninst
 2. Run it. Windows SmartScreen may warn you because this is a free unsigned app: click "More info", then "Run anyway". That warning is about the missing paid certificate, not about what the app does.
 3. Find both apps in the Start Menu under "6ixth Sense".
 
-## Script files (.sub6)
+## Script files
 
-Scripts and programs are single `.sub6` files. They are yours to keep, edit and trade: send one to a friend, they double click it and it opens in their Flasher with your settings intact. This repository collects shared scripts and prompt recipes in the folders above.
+Scripts and programs are single files, and they are yours to keep, edit and trade: send one to a friend, they double click it and it opens in their Flasher with your settings intact.
+
+- `.sub6s` a script, loads on deck A
+- `.sub6m` a meta script, loads on deck B
+- `.sub6p` a program, loads both decks at once
+
+Older `.sub6` files still open, and they upgrade to the new extension the next time you save them.
+
+The installer comes with one free sample script and one free sample meta script, already loaded on both decks the first time you open the Flasher. They ship locked so you cannot change them by accident; unlock them and do as you like. Corrected versions of those two, and anything else people share, live in [scripts](scripts) and [prompts](prompts).
 
 ## Why free?
 
